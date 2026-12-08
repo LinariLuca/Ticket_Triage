@@ -1,0 +1,41 @@
+{
+  "train_tickets": 2000,
+  "tests": {
+    "seen phrasings": {
+      "tickets": 500,
+      "rules": {
+        "accuracy": 0.784,
+        "macro_f1": 0.7168990662396929
+      },
+      "model": {
+        "accuracy": 0.95,
+        "macro_f1": 0.9498118868282726
+      },
+      "model_when_confident": {
+        "share_routed_automatically": 0.956,
+        "accuracy_of_those": 0.9686192468619247
+      }
+    },
+    "unseen phrasings": {
+      "tickets": 500,
+      "rules": {
+        "accuracy": 0.81,
+        "macro_f1": 0.7404124082160285
+      },
+      "model": {
+        "accuracy": 0.34,
+        "macro_f1": 0.3477239953203496
+      },
+      "model_when_confident": {
+        "share_routed_automatically": 0.378,
+        "accuracy_of_those": 0.3333333333333333
+      }
+    }
+  },
+  "accuracy_by_training_phrasings": {
+    "1": 0.198,
+    "2": 0.296,
+    "4": 0.35,
+    "6": 0.34
+  }
+}
